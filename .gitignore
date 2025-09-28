@@ -23,4 +23,5 @@ dist/
 *.njsproj
 *.sln
 *.sw?
-*.env
+# Ignore environment files
+.env

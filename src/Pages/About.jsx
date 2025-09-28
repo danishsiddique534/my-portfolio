@@ -182,6 +182,13 @@ const AboutPage = () => {
     },
   ], [totalProjects, totalCertificates, YearExperience]);
 
+  const socialLinks = [
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/public-profile/settings?trk=d_flagship3_profile_self_view_public_profile' },
+    { name: 'Instagram', url: 'https://www.instagram.com/danish__u/' },
+    { name: 'YouTube', url: 'https://www.youtube.com/' },
+    { name: 'GitHub', url: 'https://github.com/danishsiddique534' },
+  ];
+
   return (
     <div
       className="h-auto pb-[10%] text-white overflow-hidden px-[5%] sm:px-[5%] lg:px-[10%] mt-10 sm-mt-0" 
@@ -205,7 +212,7 @@ const AboutPage = () => {
                 data-aos="fade-right"
                 data-aos-duration="1300"
               >
-                Eki Zulfar Rachman
+                Danish Siddique
               </span>
             </h2>
             
@@ -214,7 +221,7 @@ const AboutPage = () => {
               data-aos="fade-right"
               data-aos-duration="1500"
             >
-             Seorang lulusan Teknik Jaringan Komputer dan Telekomunikasi yang memiliki ketertarikan besar dalam pengembangan Front-End. Saya berfokus pada menciptakan pengalaman digital yang menarik dan selalu berusaha memberikan solusi terbaik dalam setiap proyek yang saya kerjakan.
+             I’m a passionate Full Stack Web Developer skilled in crafting dynamic, responsive, and user-friendly applications. I love turning ideas into reality with clean code and modern technologies.
             </p>
 
                {/* Quote Section */}
@@ -235,12 +242,12 @@ const AboutPage = () => {
         </div>
         
         <blockquote className="text-gray-300 text-center lg:text-left italic font-medium text-sm relative z-10 pl-6">
-          "Leveraging AI as a professional tool, not a replacement."
+          Leveraging AI as a professional tool, not a replacement.
         </blockquote>
       </div>
 
             <div className="flex flex-col lg:flex-row items-center lg:items-start gap-4 lg:gap-4 lg:px-0 w-full">
-              <a href="https://drive.google.com/drive/folders/1BOm51Grsabb3zj6Xk27K-iRwI1zITcpo" className="w-full lg:w-auto">
+              <a href="####" className="w-full lg:w-auto">
               <button 
                 data-aos="fade-up"
                 data-aos-duration="800"
